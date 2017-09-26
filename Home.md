@@ -3,3 +3,4 @@
 ### Journals (Indexados)
 ### Congressos 
 ### Journals não indexados
+* [Acta Lúdica](https://actaludica.com/index.php/ludica)
