@@ -1,6 +1,5 @@
 # Onde Publicar
 -----------
------------
 ## Journals (Indexados)
 * [Simulation and Gaming](http://journals.sagepub.com/home/sag)
 
