@@ -5,9 +5,9 @@
 
 ## Congressos 
 * SBGames 2018
-  * Principal congresso brasileiro
-  * Queremos publicar sempre
-  * A divulgar datas e locais
+ * Principal congresso brasileiro
+ * Queremos publicar sempre
+ * A divulgar datas e locais
 
 * ABSEL 2018 
 ..* Congresso sobre jogos sérios, aprendizagem experencial. Já publicamos lá
